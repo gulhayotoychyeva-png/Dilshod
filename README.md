@@ -1,0 +1,2 @@
+# Dilshod
+salom men qaytdm
